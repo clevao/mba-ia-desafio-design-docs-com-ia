@@ -40,7 +40,13 @@ Os prompts do curso conduzem uma entrevista, uma pergunta por vez. Aqui a entrev
 pensando nos cenários de manutenção dos clientes, valeria a pena ter uma opção para suspender a notificação por um período? Como funcionaria: ao habilitar essa opção, as mensagens seriam enfileiradas na tabela, mas não seriam consumidas. Quando reativar a notificação, o worker voltaria a consumir essas mensagens. O que acha?
 ```
 
-Foram uma geração principal por documento, as correções acima e essa rodada de revisão.
+5. **Armazenamento do snapshot (revisão minha):** perguntei se valeria guardar o payload em Base64. A IA recomendou não, pelo aumento de tamanho, pela dificuldade de depuração e por não proteger os dados. A discussão mostrou que o FDD não definia o tipo da coluna, e foi registrada a proposta FDD-DADOS-05: texto em `MediumText`. O prompt:
+
+```
+sobre o snapshot, valeria a pena armazenar em base64?
+```
+
+Foram uma geração principal por documento, as correções acima e essas duas rodadas de revisão.
 
 ## Como navegar a entrega
 Ordem sugerida:

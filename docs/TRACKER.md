@@ -93,6 +93,7 @@ Itens marcados como proposta nos documentos apontam para a fala ou o arquivo que
 | FDD-DADOS-02 | `docs/FDD.md` | Modelo de Dados | Tabela outbox | TRANSCRICAO | `[09:06] Diego` |
 | FDD-DADOS-03 | `docs/FDD.md` | Modelo de Dados | Tabela de entregas | TRANSCRICAO | `[09:34] Marcos` |
 | FDD-DADOS-04 | `docs/FDD.md` | Modelo de Dados | Tabela dead letter | TRANSCRICAO | `[09:18] Diego` |
+| FDD-DADOS-05 | `docs/FDD.md` | Modelo de Dados | Payload gravado como texto (proposta) | TRANSCRICAO | `[09:52] Larissa` |
 | FDD-FLOW-01 | `docs/FDD.md` | Fluxo | Criação do evento | TRANSCRICAO | `[09:41] Bruno` |
 | FDD-FLOW-02 | `docs/FDD.md` | Fluxo | Processamento pelo worker | TRANSCRICAO | `[09:09] Diego` |
 | FDD-FLOW-03 | `docs/FDD.md` | Fluxo | Retry | TRANSCRICAO | `[09:17] Diego` |

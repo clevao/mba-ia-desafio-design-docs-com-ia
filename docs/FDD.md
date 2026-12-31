@@ -50,6 +50,8 @@ Segue `prisma/schema.prisma`: UUID `Char(36)` e tabelas em snake_case.
 
 Índices na outbox: `status` e `createdAt`. Estados: `PENDING`, `PROCESSING`, `FAILED` (aguardando nova tentativa), `DELIVERED`.
 
+**FDD-DADOS-05 (proposta): tipo da coluna `payload`.** Na outbox e na dead letter, guardar o JSON já serializado como texto (`String @db.MediumText` no Prisma), para assinar e enviar em todas as tentativas exatamente o que foi gravado. O tipo `JSON` do MySQL reorganiza o conteúdo (por exemplo, a ordem das chaves), e `@db.Text` comporta 65.535 bytes, um a menos que o limite de 64 KB. Base64 foi descartado: aumenta o tamanho em cerca de 33%, dificulta a depuração e não protege os dados.
+
 ### FDD-FLOW-01: criação do evento
 1. `changeStatus` valida a transição, ajusta estoque, atualiza o pedido e grava o histórico.
 2. Ainda na transação, chama `publishWebhookEvent(tx, order, fromStatus, toStatus)`.
