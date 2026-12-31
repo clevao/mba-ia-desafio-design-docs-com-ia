@@ -30,12 +30,11 @@ instalei o plugin. Aqui deve estar o padrão: https://devfullcycle.notion.site/D
 Os prompts do curso conduzem uma entrevista, uma pergunta por vez. Aqui a entrevista não foi feita: a transcrição e o código fizeram o papel das respostas, e o que não tinha origem foi marcado como proposta.
 
 ## Iterações e ajustes
-1. **Material do curso:** a busca simples não lia o Notion, que depende de JavaScript, e a primeira extração trouxe só títulos. A segunda página, com o índice, permitiu abrir as subpáginas completas.
-2. **Reunião contra código:** "5 tentativas" não bate com cinco intervalos; o backoff pode quebrar a ordem que a reunião supôs garantida; `User` não tem relação com `Customer`; o Zod responde `VALIDATION_ERROR` e não `WEBHOOK_INVALID_URL`. Os pontos viraram interpretações explícitas ou questões em aberto.
-3. **Correção no FDD:** um texto confuso sobre `NotFoundError` foi reescrito. Essa classe fixa o código `NOT_FOUND`.
-4. **Correção no PRD:** a primeira versão omitiu a seção de arquitetura e resumiu os requisitos em uma tabela, fora do modelo do curso.
+1. **Reunião contra código:** "5 tentativas" não bate com cinco intervalos; o backoff pode quebrar a ordem que a reunião supôs garantida; `User` não tem relação com `Customer`; o Zod responde `VALIDATION_ERROR` e não `WEBHOOK_INVALID_URL`. Os pontos viraram interpretações explícitas ou questões em aberto.
+2. **Correção no FDD:** um texto confuso sobre `NotFoundError` foi reescrito. Essa classe fixa o código `NOT_FOUND`.
+3. **Correção no PRD:** a primeira versão omitiu a seção de arquitetura e resumiu os requisitos em uma tabela, fora do modelo do curso.
 
-5. **Suspensão de notificações (revisão minha):** perguntei se valeria permitir a pausa durante manutenções do cliente. A IA avaliou o desenho e recomendou não tratar como requisito, por não ter sido discutido na reunião. Entrou como questão em aberto (RFC-OPEN-10), candidata à fase 2. O prompt:
+4. **Suspensão de notificações (revisão minha):** perguntei se valeria permitir a pausa durante manutenções do cliente. A IA avaliou o desenho e recomendou não tratar como requisito, por não ter sido discutido na reunião. Entrou como questão em aberto (RFC-OPEN-10), candidata à fase 2. O prompt:
 
 ```
 pensando nos cenários de manutenção dos clientes, valeria a pena ter uma opção para suspender a notificação por um período? Como funcionaria: ao habilitar essa opção, as mensagens seriam enfileiradas na tabela, mas não seriam consumidas. Quando reativar a notificação, o worker voltaria a consumir essas mensagens. O que acha?
